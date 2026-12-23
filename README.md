@@ -12,7 +12,9 @@
 
 ## Why this project exists
 
-The Barracuda X (2022) exposes useful headset settings through its wireless receiver, but accessing them from a Windows PC is not always convenient. Barracuda Control brings battery monitoring and headset configuration into a single desktop app, without installing a replacement audio driver.
+The Barracuda X (2022) exposes useful headset settings through its wireless receiver, but accessing them from a Windows PC is not always convenient. Barracuda Control brings battery monitoring and headset configuration into a single desktop app, without installing a replacement audio driver. 
+
+Looking for a Razer Barracuda X (2022) Windows driver? Barracuda Control is an independent companion app, not an official driver. It uses the existing Windows USB HID interface.
 
 ## What you can do
 
