@@ -3,7 +3,7 @@
   <h1>Barracuda Control</h1>
   <p><strong>An independent Windows control panel for the Razer Barracuda X (2022)</strong></p>
   <p>Battery monitoring · Native EQ · Power settings · Desktop overlay</p>
-  <p><a href="README.tr.md">Türkçe</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="LICENSE">MIT License</a></p>
+  <p><a href="https://aydinesref.github.io/barracuda-control/">Download website</a> · <a href="README.tr.md">Türkçe</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="LICENSE">MIT License</a></p>
 </div>
 
 ![Barracuda Control dashboard](docs/overview-en.png)
