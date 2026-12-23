@@ -1,0 +1,24 @@
+BARRACUDA CONTROL — THIRD-PARTY NOTICES
+
+HID transport derived from:
+  Mehdi Bouchami, razer-barracuda-x-battery — MIT
+  https://github.com/mehdibouchami/razer-barracuda-x-battery
+  See licenses/Mehdi-Bouchami-MIT.txt.
+
+Protocol understanding based on:
+  Barracuda Status contributors, leag/razer-barracuda — MIT
+  https://github.com/leag/razer-barracuda
+  See licenses/Barracuda-Status-MIT.txt.
+  ArdorBatteryTray contributors, KhromotozzDevOut/razer-barracuda-battery-tray — MIT
+  https://github.com/KhromotozzDevOut/razer-barracuda-battery-tray
+  See licenses/ArdorBatteryTray-MIT.txt.
+
+Windows .NET 8 runtime and Windows Desktop runtime are redistributed only in
+the self-contained x64 installer; licenses and notices from the runtime
+packages are included in that installer. Source build uses Microsoft's SDK.
+NSIS installer technology is separately licensed; see included COPYING notice.
+The headset illustration, application icon and wizard art are original vector
+designs. No official Razer logo, driver, firmware, installer or activation
+code is redistributed. Razer and Barracuda X are product names used for
+compatibility identification. This independent project is not affiliated
+with, endorsed by or supported by Razer Inc.
