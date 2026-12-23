@@ -37,3 +37,7 @@ Pil yüzdesi kulaklığın kendi bildirdiği değerdir; bir süre değişmemesi 
 Kaynak, derleme ve teknik ayrıntılar için [İngilizce README](README.md) ve [teknik dokümana](docs/technical-overview.md) bak.
 
 Bu proje Razer ile bağlantılı veya Razer tarafından onaylanmış değildir. İlgili ürün adları yalnızca uyumluluğu belirtmek için kullanılır.
+
+## Projeye destek ol
+
+Uygulama ücretsiz ve açık kaynaklıdır. [GitHub'da yıldız vererek](https://github.com/aydinesref/barracuda-control), [hata bildirerek](https://github.com/aydinesref/barracuda-control/issues) veya katkıda bulunarak projeyi destekleyebilirsin. Maddi destek henüz etkin değil.

@@ -85,6 +85,10 @@ The build script creates a self-contained x64 payload, includes the required lic
 - Compatibility beyond the tested receiver, long-duration USB/radio connectivity and independent surround listening tests have not been established.
 - The official Razer 7.1 engine is a separate licensed product. Selecting its Windows endpoint is not itself proof that spatial processing is active.
 
+## Support the project
+
+Barracuda Control is free and open source. If it helps you, consider giving the project a **[star on GitHub](https://github.com/aydinesref/barracuda-control)**, [sharing feedback](https://github.com/aydinesref/barracuda-control/issues), or contributing a fix. Financial sponsorship is not available yet.
+
 ## Contributing
 
 Hardware reports and targeted improvements are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes; include a model/receiver ID and reproduction steps when reporting an issue.
